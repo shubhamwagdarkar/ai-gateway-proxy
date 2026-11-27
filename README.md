@@ -1,6 +1,6 @@
 # ai-gateway-proxy
 
-**Week 27/42** — A production-patterned LLM routing proxy in C# .NET that sits in front of multiple AI providers (Anthropic, OpenAI, Azure OpenAI) and handles intelligent routing, automatic model fallback, cost tracking, and rate limiting.
+A production-patterned LLM routing proxy in C# .NET that sits in front of multiple AI providers (Anthropic, OpenAI, Azure OpenAI) and handles intelligent routing, automatic model fallback, cost tracking, and rate limiting.
 
 Built to demonstrate enterprise AI infrastructure patterns used by teams deploying LLMs at scale.
 
